@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="960" viewBox="0 0 540 960">
+  <defs>
+  <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2C537C"/>
+    <stop offset="1" stop-color="#122238"/>
+  </linearGradient>
+  <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2C537C"/>
+    <stop offset="0.55" stop-color="#1B3550"/>
+    <stop offset="1" stop-color="#132538"/>
+  </linearGradient></defs>
+  
+  <rect x="0" y="0" width="540" height="960" rx="0" fill="#FBFAF7" />
+  
+  <text x="24" y="19" font-family="Segoe UI" font-size="11" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">9:41</text>
+  <g fill="#12161C">
+    <rect x="466" y="13" width="3" height="5" rx="1"/>
+    <rect x="471" y="11" width="3" height="7" rx="1"/>
+    <rect x="476" y="9" width="3" height="9" rx="1"/>
+    <rect x="481" y="7" width="3" height="11" rx="1"/>
+    <path d="M490 10a12 12 0 0 1 16 0l-2.4 2.3a8.6 8.6 0 0 0-11.2 0z"/>
+    <circle cx="498" cy="15.4" r="1.7" fill="#12161C" />
+  </g>
+  <rect x="512" y="8" width="22" height="11" rx="3" fill="none" stroke="#12161C" stroke-width="1.2" opacity="0.6"/>
+  <rect x="514" y="10" width="16" height="7" rx="1.6" fill="#12161C"/>
+  <rect x="535" y="11" width="2" height="5" rx="1" fill="#12161C" opacity="0.5"/>
+
+
+  <g transform="translate(20 38)">
+    <rect x="0" y="0" width="42" height="42" rx="11.34" fill="url(#navyGrad)" />
+    <circle cx="34.78125" cy="5.90625" r="9.84375" fill="#FFFFFF" opacity="0.06"/>
+    <circle cx="4.59375" cy="36.75" r="7.21875" fill="#6FA0D8" opacity="0.18"/>
+    <rect x="15.75" y="8.53125" width="19.03125" height="14.4375" rx="3.9375" fill="#33597F" />
+    <rect x="13.125" y="12.46875" width="19.6875" height="14.4375" rx="3.9375" fill="#6FA0D8" />
+    <rect x="8.53125" y="16.40625" width="21.65625" height="15.75" rx="4.59375" fill="#FBFAF7" />
+    <path d="M14.4375 28.21875V21.328125L19.359375 25.59375L24.28125 21.328125V28.21875" stroke="#1F3A5F" stroke-width="2.0343750000000003" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <text x="74" y="58" font-family="Segoe UI" font-size="23" font-weight="700" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="-0.4">Good evening</text>
+  <text x="74" y="76" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">27 Nov 2026</text>
+  <g transform="translate(492 48) scale(1)" stroke="#59616D" stroke-width="1.6" stroke-linecap="round"><line x1="0" y1="4" x2="16" y2="4" stroke="#59616D" stroke-width="1.6" /><line x1="0" y1="10" x2="16" y2="10" stroke="#59616D" stroke-width="1.6" /><line x1="0" y1="16" x2="16" y2="16" stroke="#59616D" stroke-width="1.6" /><circle cx="5" cy="4" r="2.2" fill="#FFFFFF" /><circle cx="11" cy="10" r="2.2" fill="#FFFFFF" /><circle cx="6" cy="16" r="2.2" fill="#FFFFFF" /></g>
+
+  <g>
+    <defs><clipPath id="heroClip"><rect x="20" y="98" width="500" height="196" rx="22"/></clipPath></defs>
+    <g clip-path="url(#heroClip)">
+    <rect x="20" y="98" width="500" height="196" rx="22" fill="url(#heroGrad)" />
+    <circle cx="474" cy="132" r="92" fill="#FFFFFF" opacity="0.05"/>
+    <circle cx="74" cy="248" r="40" fill="#6FA0D8" opacity="0.12"/>
+    <circle cx="420" cy="192" r="96" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="38" y="130" font-family="Segoe UI" font-size="9.5" font-weight="600" fill="#FFFFFF" text-anchor="start" opacity="0.6" letter-spacing="1.6">TODAY</text>
+    <text x="38" y="194" font-family="Segoe UI" font-size="56" font-weight="700" fill="#FFFFFF" text-anchor="start" opacity="1" letter-spacing="-2">12</text>
+    <text x="38" y="216" font-family="Segoe UI" font-size="12" font-weight="400" fill="#FFFFFF" text-anchor="start" opacity="0.72" letter-spacing="0">cards due</text>
+    <circle cx="442" cy="178" r="38" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="7"/>
+    <path d="M442 140 a38 38 0 0 1 30 24" fill="none" stroke="#9DBBE0" stroke-width="7" stroke-linecap="round"/>
+    <text x="442" y="178" font-family="Segoe UI" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle" opacity="1" letter-spacing="0">7/20</text>
+    <text x="442" y="192" font-family="Segoe UI" font-size="8" font-weight="400" fill="#FFFFFF" text-anchor="middle" opacity="0.55" letter-spacing="1">GOAL</text>
+    <rect x="38" y="244" width="464" height="48" rx="14" fill="#FFFFFF" />
+    <g transform="translate(219 258) scale(0.9)" stroke="#1F3A5F" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4l9 6-9 6z" fill="#1F3A5F" stroke="none"/></g>
+    <text x="245" y="274" font-family="Segoe UI" font-size="13" font-weight="600" fill="#1F3A5F" text-anchor="start" opacity="1" letter-spacing="0">Start review</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="20" y="310" width="500" height="66" rx="16" fill="#FFFFFF" /><rect x="20" y="310" width="500" height="66" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+    <text x="103" y="340" font-family="Segoe UI" font-size="19" font-weight="700" fill="#12161C" text-anchor="middle" opacity="1" letter-spacing="0">8</text>
+    <text x="103" y="356" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Decks</text>
+    <line x1="187" y1="324" x2="187" y2="362" stroke="#E7E2D9" stroke-width="1" />
+    <text x="270" y="340" font-family="Segoe UI" font-size="19" font-weight="700" fill="#12161C" text-anchor="middle" opacity="1" letter-spacing="0">95</text>
+    <text x="270" y="356" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Cards</text>
+    <line x1="354" y1="324" x2="354" y2="362" stroke="#E7E2D9" stroke-width="1" />
+    <text x="437" y="340" font-family="Segoe UI" font-size="19" font-weight="700" fill="#A9781C" text-anchor="middle" opacity="1" letter-spacing="0">6</text>
+    <text x="437" y="356" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Day streak</text>
+  </g>
+
+  
+  <text x="20" y="408" font-family="Segoe UI" font-size="17" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="-0.2">Recent decks</text>
+  <text x="520" y="408" font-family="Segoe UI" font-size="11" font-weight="500" fill="#4C7FB8" text-anchor="end" opacity="1" letter-spacing="0">See all</text>
+
+  
+  <rect x="20" y="424" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="424" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="441" width="38" height="38" rx="11" fill="#1F3A5F" />
+  <g transform="translate(45 450) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="455" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Biology</text>
+  <text x="86" y="472" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">24 cards</text>
+  <circle cx="142" cy="468" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="472" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#A9781C" text-anchor="start" opacity="1" letter-spacing="0">5 due</text>
+  <g transform="translate(492 450) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="482" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="482" width="259.16" height="4" rx="2" fill="#1F3A5F" />
+
+  
+  <rect x="20" y="506" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="506" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="523" width="38" height="38" rx="11" fill="#4C7FB8" />
+  <g transform="translate(45 532) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="537" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Spanish</text>
+  <text x="86" y="554" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">18 cards</text>
+  <circle cx="142" cy="550" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="554" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#A9781C" text-anchor="start" opacity="1" letter-spacing="0">2 due</text>
+  <g transform="translate(492 532) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="564" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="564" width="171.38" height="4" rx="2" fill="#4C7FB8" />
+
+  
+  <rect x="20" y="588" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="588" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="605" width="38" height="38" rx="11" fill="#3E7C5A" />
+  <g transform="translate(45 614) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="619" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Chemistry</text>
+  <text x="86" y="636" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">12 cards</text>
+  <circle cx="142" cy="632" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="636" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#A9781C" text-anchor="start" opacity="1" letter-spacing="0">3 due</text>
+  <g transform="translate(492 614) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="646" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="646" width="104.5" height="4" rx="2" fill="#3E7C5A" />
+
+
+  
+  <text x="20" y="700" font-family="Segoe UI" font-size="17" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="-0.2">This week</text>
+  
+
+  <rect x="20" y="716" width="500" height="104" rx="16" fill="#FFFFFF" /><rect x="20" y="716" width="500" height="104" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="44" y="767.2" width="34" height="16.8" rx="3" fill="#B7CBE2" />
+        <text x="61" y="806" font-family="Segoe UI" font-size="8.5" font-weight="400" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Mo</text><rect x="110" y="750.4" width="34" height="33.6" rx="3" fill="#B7CBE2" />
+        <text x="127" y="806" font-family="Segoe UI" font-size="8.5" font-weight="400" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Tu</text><rect x="176" y="771.4" width="34" height="12.600000000000001" rx="3" fill="#B7CBE2" />
+        <text x="193" y="806" font-family="Segoe UI" font-size="8.5" font-weight="400" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">We</text><rect x="242" y="737.8" width="34" height="46.2" rx="3" fill="#B7CBE2" />
+        <text x="259" y="806" font-family="Segoe UI" font-size="8.5" font-weight="400" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Th</text><rect x="308" y="754.6" width="34" height="29.400000000000002" rx="3" fill="#B7CBE2" />
+        <text x="325" y="806" font-family="Segoe UI" font-size="8.5" font-weight="400" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Fr</text><rect x="374" y="763" width="34" height="21" rx="3" fill="#B7CBE2" />
+        <text x="391" y="806" font-family="Segoe UI" font-size="8.5" font-weight="400" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Sa</text><rect x="440" y="746.2" width="34" height="37.800000000000004" rx="3" fill="#4C7FB8" />
+        <text x="457" y="806" font-family="Segoe UI" font-size="8.5" font-weight="400" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Su</text>
+
+  <rect x="0" y="884" width="540" height="76" rx="0" fill="#FFFFFF" /><line x1="0" y1="884" x2="540" y2="884" stroke="#E7E2D9" stroke-width="1" opacity="0.8"/><g transform="translate(57.5 902) scale(1)" stroke="#1F3A5F" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.2 10 4l7 6.2V17H3z"/><path d="M8 17v-5h4v5"/></g>
+        <text x="67.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="600" fill="#1F3A5F" text-anchor="middle" opacity="1" letter-spacing="0">Home</text><g transform="translate(192.5 902) scale(1)" stroke="#8A919C" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="12" height="16" rx="2"/><path d="M8 4v16"/></g>
+        <text x="202.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Library</text><g transform="translate(327.5 902) scale(1)" stroke="#8A919C" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+        <text x="337.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Review</text><g transform="translate(462.5 902) scale(1)" stroke="#8A919C" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17V11M10 17V5M16 17v-8"/></g>
+        <text x="472.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Insights</text>
+
+</svg>

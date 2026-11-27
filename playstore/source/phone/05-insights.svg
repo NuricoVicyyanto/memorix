@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="960" viewBox="0 0 540 960">
+  <defs>
+  <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2C537C"/>
+    <stop offset="1" stop-color="#122238"/>
+  </linearGradient>
+  <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2C537C"/>
+    <stop offset="0.55" stop-color="#1B3550"/>
+    <stop offset="1" stop-color="#132538"/>
+  </linearGradient></defs>
+  
+  <rect x="0" y="0" width="540" height="960" rx="0" fill="#FBFAF7" />
+  
+  <text x="24" y="19" font-family="Segoe UI" font-size="11" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">9:41</text>
+  <g fill="#12161C">
+    <rect x="466" y="13" width="3" height="5" rx="1"/>
+    <rect x="471" y="11" width="3" height="7" rx="1"/>
+    <rect x="476" y="9" width="3" height="9" rx="1"/>
+    <rect x="481" y="7" width="3" height="11" rx="1"/>
+    <path d="M490 10a12 12 0 0 1 16 0l-2.4 2.3a8.6 8.6 0 0 0-11.2 0z"/>
+    <circle cx="498" cy="15.4" r="1.7" fill="#12161C" />
+  </g>
+  <rect x="512" y="8" width="22" height="11" rx="3" fill="none" stroke="#12161C" stroke-width="1.2" opacity="0.6"/>
+  <rect x="514" y="10" width="16" height="7" rx="1.6" fill="#12161C"/>
+  <rect x="535" y="11" width="2" height="5" rx="1" fill="#12161C" opacity="0.5"/>
+
+
+  <text x="20" y="58" font-family="Segoe UI" font-size="23" font-weight="700" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="-0.4">Insights</text>
+
+  <rect x="20" y="84" width="246" height="82" rx="16" fill="#FFFFFF" /><rect x="20" y="84" width="246" height="82" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+        <rect x="34" y="98" width="28" height="28" rx="8" fill="#E8EFF7" />
+        <g transform="translate(41 105) scale(0.7)" stroke="#1F3A5F" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="14" rx="2"/><path d="M4 6v11a1 1 0 0 0 1 1h9"/></g>
+        <text x="34" y="148" font-family="Segoe UI" font-size="20" font-weight="700" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">95</text>
+        <text x="70" y="148" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">Cards</text><rect x="274" y="84" width="246" height="82" rx="16" fill="#FFFFFF" /><rect x="274" y="84" width="246" height="82" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+        <rect x="288" y="98" width="28" height="28" rx="8" fill="#FBF1DC" />
+        <g transform="translate(295 105) scale(0.7)" stroke="#A9781C" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="11" r="6"/><path d="M10 8v3l2 2M5 4 3 6M15 4l2 2"/></g>
+        <text x="288" y="148" font-family="Segoe UI" font-size="20" font-weight="700" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">12</text>
+        <text x="324" y="148" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">Due</text><rect x="20" y="176" width="246" height="82" rx="16" fill="#FFFFFF" /><rect x="20" y="176" width="246" height="82" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+        <rect x="34" y="190" width="28" height="28" rx="8" fill="#E4F0E9" />
+        <g transform="translate(41 197) scale(0.7)" stroke="#3E7C5A" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l4 4 8-9"/></g>
+        <text x="34" y="240" font-family="Segoe UI" font-size="20" font-weight="700" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">116</text>
+        <text x="70" y="240" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">Remembered</text><rect x="274" y="176" width="246" height="82" rx="16" fill="#FFFFFF" /><rect x="274" y="176" width="246" height="82" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+        <rect x="288" y="190" width="28" height="28" rx="8" fill="#F4F1EB" />
+        <g transform="translate(295 197) scale(0.7)" stroke="#59616D" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+        <text x="288" y="240" font-family="Segoe UI" font-size="20" font-weight="700" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">142</text>
+        <text x="324" y="240" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">Reviews</text>
+
+  <rect x="20" y="270" width="500" height="104" rx="16" fill="#FFFFFF" /><rect x="20" y="270" width="500" height="104" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <text x="38" y="296" font-family="Segoe UI" font-size="13.5" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Accuracy</text>
+  <text x="502" y="298" font-family="Segoe UI" font-size="18" font-weight="700" fill="#3E7C5A" text-anchor="end" opacity="1" letter-spacing="0">82%</text>
+  <rect x="38" y="312" width="464" height="8" rx="4" fill="#EDE9E1" />
+  <rect x="38" y="312" width="380" height="8" rx="4" fill="#3E7C5A" />
+  <text x="38" y="340" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">116 of 142 reviews · 6 day streak · best 9</text>
+
+  
+  <text x="20" y="404" font-family="Segoe UI" font-size="17" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="-0.2">Last 14 days</text>
+  
+
+  <rect x="20" y="420" width="500" height="140" rx="16" fill="#FFFFFF" /><rect x="20" y="420" width="500" height="140" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="38" y="508" width="22" height="18" rx="3" fill="#B7CBE2" /><rect x="71" y="496" width="22" height="30" rx="3" fill="#B7CBE2" /><rect x="104" y="514" width="22" height="12" rx="3" fill="#B7CBE2" /><rect x="137" y="478" width="22" height="48" rx="3" fill="#B7CBE2" /><rect x="170" y="502" width="22" height="24" rx="3" fill="#B7CBE2" /><rect x="203" y="484" width="22" height="42" rx="3" fill="#B7CBE2" /><rect x="236" y="472" width="22" height="54" rx="3" fill="#B7CBE2" /><rect x="269" y="490" width="22" height="36" rx="3" fill="#B7CBE2" /><rect x="302" y="502" width="22" height="24" rx="3" fill="#B7CBE2" /><rect x="335" y="478" width="22" height="48" rx="3" fill="#B7CBE2" /><rect x="368" y="466" width="22" height="60" rx="3" fill="#B7CBE2" /><rect x="401" y="484" width="22" height="42" rx="3" fill="#B7CBE2" /><rect x="434" y="472" width="22" height="54" rx="3" fill="#B7CBE2" /><rect x="467" y="460" width="22" height="66" rx="3" fill="#4C7FB8" />
+  <text x="38" y="548" font-family="Segoe UI" font-size="8" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">29 Oct</text>
+  <text x="502" y="548" font-family="Segoe UI" font-size="8" font-weight="400" fill="#8A919C" text-anchor="end" opacity="1" letter-spacing="0">Today</text>
+
+  
+  <text x="20" y="588" font-family="Segoe UI" font-size="17" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="-0.2">By deck</text>
+  
+
+  <rect x="20" y="600" width="500" height="58" rx="16" fill="#FFFFFF" /><rect x="20" y="600" width="500" height="58" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+        <circle cx="40" cy="621" r="4.5" fill="#1F3A5F" />
+        <text x="54" y="625" font-family="Segoe UI" font-size="12.5" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Biology</text>
+        <text x="502" y="625" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="end" opacity="1" letter-spacing="0">17/24</text>
+        <rect x="38" y="638" width="464" height="5" rx="2.5" fill="#EDE9E1" />
+        <rect x="38" y="638" width="324.79999999999995" height="5" rx="2.5" fill="#1F3A5F" /><rect x="20" y="666" width="500" height="58" rx="16" fill="#FFFFFF" /><rect x="20" y="666" width="500" height="58" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+        <circle cx="40" cy="687" r="4.5" fill="#4C7FB8" />
+        <text x="54" y="691" font-family="Segoe UI" font-size="12.5" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Spanish</text>
+        <text x="502" y="691" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="end" opacity="1" letter-spacing="0">10/18</text>
+        <rect x="38" y="704" width="464" height="5" rx="2.5" fill="#EDE9E1" />
+        <rect x="38" y="704" width="255.20000000000002" height="5" rx="2.5" fill="#4C7FB8" /><rect x="20" y="732" width="500" height="58" rx="16" fill="#FFFFFF" /><rect x="20" y="732" width="500" height="58" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+        <circle cx="40" cy="753" r="4.5" fill="#3E7C5A" />
+        <text x="54" y="757" font-family="Segoe UI" font-size="12.5" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Chemistry</text>
+        <text x="502" y="757" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="end" opacity="1" letter-spacing="0">5/12</text>
+        <rect x="38" y="770" width="464" height="5" rx="2.5" fill="#EDE9E1" />
+        <rect x="38" y="770" width="185.60000000000002" height="5" rx="2.5" fill="#3E7C5A" /><rect x="20" y="798" width="500" height="58" rx="16" fill="#FFFFFF" /><rect x="20" y="798" width="500" height="58" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+        <circle cx="40" cy="819" r="4.5" fill="#A9781C" />
+        <text x="54" y="823" font-family="Segoe UI" font-size="12.5" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Physics</text>
+        <text x="502" y="823" font-family="Segoe UI" font-size="9.5" font-weight="400" fill="#8A919C" text-anchor="end" opacity="1" letter-spacing="0">3/9</text>
+        <rect x="38" y="836" width="464" height="5" rx="2.5" fill="#EDE9E1" />
+        <rect x="38" y="836" width="153.12" height="5" rx="2.5" fill="#A9781C" />
+
+  <rect x="0" y="884" width="540" height="76" rx="0" fill="#FFFFFF" /><line x1="0" y1="884" x2="540" y2="884" stroke="#E7E2D9" stroke-width="1" opacity="0.8"/><g transform="translate(57.5 902) scale(1)" stroke="#8A919C" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.2 10 4l7 6.2V17H3z"/><path d="M8 17v-5h4v5"/></g>
+        <text x="67.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Home</text><g transform="translate(192.5 902) scale(1)" stroke="#8A919C" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="12" height="16" rx="2"/><path d="M8 4v16"/></g>
+        <text x="202.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Library</text><g transform="translate(327.5 902) scale(1)" stroke="#8A919C" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+        <text x="337.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Review</text><g transform="translate(462.5 902) scale(1)" stroke="#1F3A5F" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17V11M10 17V5M16 17v-8"/></g>
+        <text x="472.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="600" fill="#1F3A5F" text-anchor="middle" opacity="1" letter-spacing="0">Insights</text>
+
+</svg>

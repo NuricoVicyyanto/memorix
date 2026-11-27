@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="960" viewBox="0 0 540 960">
+  <defs>
+  <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2C537C"/>
+    <stop offset="1" stop-color="#122238"/>
+  </linearGradient>
+  <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2C537C"/>
+    <stop offset="0.55" stop-color="#1B3550"/>
+    <stop offset="1" stop-color="#132538"/>
+  </linearGradient></defs>
+  
+  <rect x="0" y="0" width="540" height="960" rx="0" fill="#FBFAF7" />
+  
+  <text x="24" y="19" font-family="Segoe UI" font-size="11" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">9:41</text>
+  <g fill="#12161C">
+    <rect x="466" y="13" width="3" height="5" rx="1"/>
+    <rect x="471" y="11" width="3" height="7" rx="1"/>
+    <rect x="476" y="9" width="3" height="9" rx="1"/>
+    <rect x="481" y="7" width="3" height="11" rx="1"/>
+    <path d="M490 10a12 12 0 0 1 16 0l-2.4 2.3a8.6 8.6 0 0 0-11.2 0z"/>
+    <circle cx="498" cy="15.4" r="1.7" fill="#12161C" />
+  </g>
+  <rect x="512" y="8" width="22" height="11" rx="3" fill="none" stroke="#12161C" stroke-width="1.2" opacity="0.6"/>
+  <rect x="514" y="10" width="16" height="7" rx="1.6" fill="#12161C"/>
+  <rect x="535" y="11" width="2" height="5" rx="1" fill="#12161C" opacity="0.5"/>
+
+
+  <text x="20" y="58" font-family="Segoe UI" font-size="23" font-weight="700" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="-0.4">Library</text>
+  <text x="20" y="76" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">8 decks · 95 cards</text>
+  <rect x="432" y="42" width="88" height="32" rx="16" fill="#1F3A5F" />
+  <g transform="translate(448 48) scale(0.9)" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4v12M4 10h12"/></g>
+  <text x="470" y="62" font-family="Segoe UI" font-size="11" font-weight="500" fill="#FFFFFF" text-anchor="start" opacity="1" letter-spacing="0">New</text>
+
+  <rect x="20" y="96" width="500" height="44" rx="12" fill="#FFFFFF" /><rect x="20" y="96" width="500" height="44" rx="12" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <g transform="translate(38 107) scale(0.9)" stroke="#8A919C" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="5"/><path d="M13 13l4 4"/></g>
+  <text x="64" y="123" font-family="Segoe UI" font-size="12" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">Search decks</text>
+
+  
+  <rect x="20" y="158" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="158" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="175" width="38" height="38" rx="11" fill="#1F3A5F" />
+  <g transform="translate(45 184) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="189" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Biology</text>
+  <text x="86" y="206" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">24 cards</text>
+  <circle cx="142" cy="202" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="206" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#A9781C" text-anchor="start" opacity="1" letter-spacing="0">5 due</text>
+  <g transform="translate(492 184) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="216" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="216" width="259.16" height="4" rx="2" fill="#1F3A5F" />
+
+  
+  <rect x="20" y="240" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="240" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="257" width="38" height="38" rx="11" fill="#4C7FB8" />
+  <g transform="translate(45 266) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="271" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Spanish</text>
+  <text x="86" y="288" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">18 cards</text>
+  <circle cx="142" cy="284" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="288" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#A9781C" text-anchor="start" opacity="1" letter-spacing="0">2 due</text>
+  <g transform="translate(492 266) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="298" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="298" width="171.38" height="4" rx="2" fill="#4C7FB8" />
+
+  
+  <rect x="20" y="322" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="322" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="339" width="38" height="38" rx="11" fill="#8A5A44" />
+  <g transform="translate(45 348) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="353" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">History</text>
+  <text x="86" y="370" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">14 cards</text>
+  <circle cx="142" cy="366" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="370" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#3E7C5A" text-anchor="start" opacity="1" letter-spacing="0">Done</text>
+  <g transform="translate(492 348) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="380" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="380" width="418" height="4" rx="2" fill="#8A5A44" />
+
+  
+  <rect x="20" y="404" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="404" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="421" width="38" height="38" rx="11" fill="#3E7C5A" />
+  <g transform="translate(45 430) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="435" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Chemistry</text>
+  <text x="86" y="452" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">12 cards</text>
+  <circle cx="142" cy="448" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="452" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#A9781C" text-anchor="start" opacity="1" letter-spacing="0">3 due</text>
+  <g transform="translate(492 430) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="462" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="462" width="104.5" height="4" rx="2" fill="#3E7C5A" />
+
+  
+  <rect x="20" y="486" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="486" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="503" width="38" height="38" rx="11" fill="#A9781C" />
+  <g transform="translate(45 512) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="517" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Physics</text>
+  <text x="86" y="534" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">9 cards</text>
+  <circle cx="142" cy="530" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="534" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#A9781C" text-anchor="start" opacity="1" letter-spacing="0">1 due</text>
+  <g transform="translate(492 512) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="544" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="544" width="137.94" height="4" rx="2" fill="#A9781C" />
+
+  
+  <rect x="20" y="568" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="568" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="585" width="38" height="38" rx="11" fill="#6B5B95" />
+  <g transform="translate(45 594) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="599" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Design</text>
+  <text x="86" y="616" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">6 cards</text>
+  <circle cx="142" cy="612" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="616" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#3E7C5A" text-anchor="start" opacity="1" letter-spacing="0">Done</text>
+  <g transform="translate(492 594) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="626" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="626" width="66.88" height="4" rx="2" fill="#6B5B95" />
+
+  
+  <rect x="20" y="650" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="650" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="667" width="38" height="38" rx="11" fill="#2F6F6B" />
+  <g transform="translate(45 676) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="681" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Geography</text>
+  <text x="86" y="698" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">7 cards</text>
+  <circle cx="142" cy="694" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="698" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#3E7C5A" text-anchor="start" opacity="1" letter-spacing="0">Done</text>
+  <g transform="translate(492 676) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="708" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="708" width="334.40000000000003" height="4" rx="2" fill="#2F6F6B" />
+
+  
+  <rect x="20" y="732" width="500" height="72" rx="16" fill="#FFFFFF" /><rect x="20" y="732" width="500" height="72" rx="16" fill="none" stroke="#E7E2D9" stroke-width="1"/>
+  <rect x="36" y="749" width="38" height="38" rx="11" fill="#A8453C" />
+  <g transform="translate(45 758) scale(1)" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+  <text x="86" y="763" font-family="Segoe UI" font-size="14" font-weight="600" fill="#12161C" text-anchor="start" opacity="1" letter-spacing="0">Art</text>
+  <text x="86" y="780" font-family="Segoe UI" font-size="10.5" font-weight="400" fill="#8A919C" text-anchor="start" opacity="1" letter-spacing="0">5 cards</text>
+  <circle cx="142" cy="776" r="1.6" fill="#E7E2D9" />
+  <text x="150" y="780" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#3E7C5A" text-anchor="start" opacity="1" letter-spacing="0">Done</text>
+  <g transform="translate(492 758) scale(0.8)" stroke="#8A919C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 6-7 6"/></g>
+  <rect x="86" y="790" width="418" height="4" rx="2" fill="#EDE9E1" />
+  <rect x="86" y="790" width="83.60000000000001" height="4" rx="2" fill="#A8453C" />
+
+
+  <rect x="0" y="884" width="540" height="76" rx="0" fill="#FFFFFF" /><line x1="0" y1="884" x2="540" y2="884" stroke="#E7E2D9" stroke-width="1" opacity="0.8"/><g transform="translate(57.5 902) scale(1)" stroke="#8A919C" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.2 10 4l7 6.2V17H3z"/><path d="M8 17v-5h4v5"/></g>
+        <text x="67.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Home</text><g transform="translate(192.5 902) scale(1)" stroke="#1F3A5F" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="12" height="16" rx="2"/><path d="M8 4v16"/></g>
+        <text x="202.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="600" fill="#1F3A5F" text-anchor="middle" opacity="1" letter-spacing="0">Library</text><g transform="translate(327.5 902) scale(1)" stroke="#8A919C" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3l7 4-7 4-7-4z"/><path d="M3 11l7 4 7-4"/><path d="M3 15l7 4 7-4"/></g>
+        <text x="337.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Review</text><g transform="translate(462.5 902) scale(1)" stroke="#8A919C" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17V11M10 17V5M16 17v-8"/></g>
+        <text x="472.5" y="938" font-family="Segoe UI" font-size="10.5" font-weight="500" fill="#8A919C" text-anchor="middle" opacity="1" letter-spacing="0">Insights</text>
+
+</svg>

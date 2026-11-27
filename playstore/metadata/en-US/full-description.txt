@@ -1,0 +1,27 @@
+Memorix is a calm, offline flashcard app built around spaced repetition (SM-2).
+
+Create your own decks and cards, review them when they are due, and rate how well you remembered the answer. Memorix schedules the next review at the right time — 1 day, 6 days, then longer intervals — so you spend less time re-reading and more time remembering.
+
+WHY MEMORIX
+• Works fully offline: no account, no internet, no ads.
+• Smart SM-2 scheduling for every card.
+• Four review buttons: Again, Hard, Good, Easy.
+• Clear stats: streak, accuracy, daily activity, and progress by deck.
+• Optional local daily reminders.
+• Export and import JSON or CSV backups.
+• Light and dark themes.
+• Your data stays on your device.
+
+PERFECT FOR
+• Students preparing for exams
+• Language learners building vocabulary
+• Anyone who wants to remember what they read
+
+FREE AND PRIVATE
+Every feature is free. There is no sign-up, no subscription, no tracking, and no cloud. Memorix never sends your cards anywhere.
+
+START IN A MINUTE
+1. Create a deck.
+2. Add a card with a question and an answer.
+3. Review the cards that are due.
+4. Rate your recall and let Memorix schedule the next review.

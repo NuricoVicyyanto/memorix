@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memorix — Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fbfaf7;
+        --surface: #ffffff;
+        --text: #12161c;
+        --muted: #59616d;
+        --border: #e7e2d9;
+        --primary: #1f3a5f;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e1116;
+          --surface: #161b22;
+          --text: #f2f4f7;
+          --muted: #a9b2be;
+          --border: #2a323d;
+          --primary: #9dbbe0;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+        line-height: 1.65;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 24px 80px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 28px;
+      }
+      .mark {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #2c537c, #122238);
+        display: grid;
+        place-items: center;
+        color: #fbfaf7;
+        font-weight: 700;
+      }
+      h1 { font-size: 34px; line-height: 1.2; margin: 0 0 4px; letter-spacing: -0.6px; }
+      h2 { font-size: 20px; margin: 32px 0 8px; letter-spacing: -0.2px; }
+      p, li { color: var(--text); }
+      .muted { color: var(--muted); font-size: 14px; }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 18px 20px;
+        margin: 16px 0;
+      }
+      table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+      th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+      th { color: var(--muted); font-weight: 600; }
+      a { color: var(--primary); }
+      code {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 1px 5px;
+        font-size: 0.9em;
+      }
+      footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand">
+        <div class="mark">M</div>
+        <div>
+          <div style="font-weight: 700">Memorix</div>
+          <div class="muted">Flashcards, offline</div>
+        </div>
+      </div>
+
+      <h1>Privacy Policy</h1>
+      <p class="muted">Last updated: 27 November 2026 · Package: <code>com.memorix.flashcards</code></p>
+
+      <div class="card">
+        <strong>Short version:</strong> Memorix collects no personal data. Everything you create
+        stays on your device. There are no accounts, ads, analytics, or servers.
+      </div>
+
+      <h2>1. Information we collect</h2>
+      <p>
+        <strong>None.</strong> Memorix has no servers, no user accounts, no analytics SDKs, no
+        advertising SDKs, and no crash reporting services. We cannot see your decks, cards,
+        review history, or settings.
+      </p>
+
+      <h2>2. Data stored on your device</h2>
+      <p>Memorix stores the following locally in an SQLite database inside the app's private storage:</p>
+      <ul>
+        <li>deck names, descriptions, and colors</li>
+        <li>flashcard content (front, back, notes, tags)</li>
+        <li>review schedule and review history (SM-2 values)</li>
+        <li>app settings such as theme, daily goal, and reminder time</li>
+      </ul>
+      <p>
+        This data is used only to provide the app's features. It never leaves your device
+        unless <strong>you</strong> explicitly export it.
+      </p>
+
+      <h2>3. Network access</h2>
+      <p>
+        The app is designed to work fully offline. It does not make HTTP requests to our servers
+        because there are none. Android builds may contain the standard <code>INTERNET</code>
+        permission added by the Expo toolchain; Memorix itself does not use it to transmit your data.
+      </p>
+
+      <h2>4. Notifications</h2>
+      <p>
+        If you enable the optional daily reminder, Memorix schedules a local notification on your
+        device using Android's notification APIs. No push token, server, or external service is
+        involved. You can disable reminders at any time in Settings or in Android system settings.
+      </p>
+
+      <h2>5. Export and import</h2>
+      <p>
+        Memorix lets you export your data to JSON or CSV. This happens only when you tap an export
+        button. The file is created in the app's cache and handed to the Android share sheet, where
+        you choose the destination (for example, Files or Drive). We do not receive a copy.
+      </p>
+      <p>
+        Import works the same way: you pick a local file, and Memorix reads it on-device.
+      </p>
+
+      <h2>6. Permissions</h2>
+      <table>
+        <thead>
+          <tr><th>Permission</th><th>Why</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Notifications</td><td>Optional daily review reminder</td></tr>
+          <tr><td>Vibration</td><td>Subtle haptic feedback while reviewing</td></tr>
+          <tr><td>Internet</td><td>Added by the Expo build toolchain; not used by app logic</td></tr>
+          <tr><td>Storage (older Android)</td><td>Only for user-initiated export/sharing</td></tr>
+        </tbody>
+      </table>
+      <p>Memorix does not request camera, microphone, location, contacts, or health data.</p>
+
+      <h2>7. Children</h2>
+      <p>
+        The app does not collect personal data from anyone, including children under 13. The
+        content is general-purpose study material.
+      </p>
+
+      <h2>8. Data deletion</h2>
+      <p>
+        You can delete individual decks and cards inside the app. Deleting a deck removes its cards
+        and review history. Uninstalling Memorix removes the entire local database. Because we never
+        receive your data, there is nothing for us to delete on a server.
+      </p>
+
+      <h2>9. Third parties</h2>
+      <p>
+        Memorix does not include third-party advertising, analytics, or tracking libraries. The app
+        is built with open-source frameworks (React Native, Expo, SQLite, Drizzle ORM), which run
+        locally on your device.
+      </p>
+
+      <h2>10. Changes to this policy</h2>
+      <p>
+        If this policy changes, the updated version will be published at this URL with a new
+        "Last updated" date. Material changes will be reflected in the app's release notes.
+      </p>
+
+      <h2>11. Contact</h2>
+      <p>
+        Email: <a href="mailto:support@your-domain.com">support@your-domain.com</a><br />
+        Developer: Your Name / Your Studio
+      </p>
+      <p class="muted">
+        Replace these placeholders with your real contact details and host this page at the
+        privacy policy URL before publishing.
+      </p>
+
+      <footer>© 2026 Memorix. All data stays on your device.</footer>
+    </main>
+  </body>
+</html>

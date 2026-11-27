@@ -1,0 +1,1 @@
+First release: offline decks, SM-2 scheduling, insights, local reminders, and JSON/CSV backup.

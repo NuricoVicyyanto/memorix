@@ -1,0 +1,20 @@
+{
+  "appName": "Memorix",
+  "packageName": "com.memorix.flashcards",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "category": "Education",
+  "contentRating": "Everyone",
+  "defaultLanguage": "en-US",
+  "supportedLanguages": ["en-US", "id-ID"],
+  "privacyPolicyUrl": "https://your-domain.com/memorix/privacy",
+  "contactEmail": "support@your-domain.com",
+  "website": "",
+  "containsAds": false,
+  "inAppPurchases": false,
+  "accountRequired": false,
+  "internetRequired": false,
+  "minAndroidSdk": 24,
+  "targetAndroidSdk": "Managed by Expo SDK 58",
+  "notes": "Replace placeholder URL and email before submitting to Google Play. Version values must match app.json."
+}

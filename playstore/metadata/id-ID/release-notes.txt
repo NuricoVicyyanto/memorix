@@ -1,0 +1,1 @@
+Rilis pertama: dek offline, penjadwalan SM-2, wawasan, pengingat lokal, dan cadangan JSON/CSV.

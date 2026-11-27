@@ -1,0 +1,27 @@
+Memorix adalah aplikasi flashcard offline yang tenang dan fokus pada pengulangan berjarak (SM-2).
+
+Buat dek dan kartu sendiri, ulangi saat jatuh tempo, lalu nilai seberapa baik kamu mengingat jawabannya. Memorix menjadwalkan ulangan berikutnya di waktu yang tepat — 1 hari, 6 hari, lalu interval yang makin panjang — sehingga kamu tidak perlu terus membaca ulang.
+
+KENAPA MEMORIX
+• Sepenuhnya offline: tanpa akun, tanpa internet, tanpa iklan.
+• Penjadwalan SM-2 untuk setiap kartu.
+• Empat tombol penilaian: Again, Hard, Good, Easy.
+• Statistik jelas: streak, akurasi, aktivitas harian, dan progres per dek.
+• Pengingat harian lokal (opsional).
+• Ekspor dan impor cadangan JSON atau CSV.
+• Tema terang dan gelap.
+• Data tetap di perangkatmu.
+
+COCOK UNTUK
+• Pelajar dan mahasiswa yang menyiapkan ujian
+• Pembelajar bahasa yang menambah kosakata
+• Siapa pun yang ingin mengingat apa yang dibaca
+
+GRATIS DAN PRIVAT
+Semua fitur gratis. Tidak ada pendaftaran, langganan, pelacakan, atau cloud. Memorix tidak pernah mengirim kartumu ke mana pun.
+
+MULAI DALAM SATU MENIT
+1. Buat dek.
+2. Tambahkan kartu berisi pertanyaan dan jawaban.
+3. Ulangi kartu yang jatuh tempo.
+4. Nilai ingatanmu dan biarkan Memorix menjadwalkan ulangan berikutnya.

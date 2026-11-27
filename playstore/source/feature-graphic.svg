@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+    <defs>
+      
+  <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2C537C"/>
+    <stop offset="1" stop-color="#122238"/>
+  </linearGradient>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#2C537C"/>
+        <stop offset="0.6" stop-color="#1B3550"/>
+        <stop offset="1" stop-color="#0F1E2E"/>
+      </linearGradient>
+    </defs>
+    <rect x="0" y="0" width="1024" height="500" rx="0" fill="url(#bg)" />
+    <circle cx="900" cy="40" r="280" fill="#FFFFFF" opacity="0.05"/>
+    <circle cx="80" cy="500" r="200" fill="#6FA0D8" opacity="0.10"/>
+    <circle cx="830" cy="380" r="150" fill="none" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect x="80" y="158" width="150" height="150" rx="40.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <g transform="translate(80 158)">
+    <rect x="0" y="0" width="150" height="150" rx="40.5" fill="url(#navyGrad)" />
+    <circle cx="124.21875" cy="21.09375" r="35.15625" fill="#FFFFFF" opacity="0.06"/>
+    <circle cx="16.40625" cy="131.25" r="25.78125" fill="#6FA0D8" opacity="0.18"/>
+    <rect x="56.25" y="30.46875" width="67.96875" height="51.5625" rx="14.0625" fill="#33597F" />
+    <rect x="46.875" y="44.53125" width="70.3125" height="51.5625" rx="14.0625" fill="#6FA0D8" />
+    <rect x="30.46875" y="58.59375" width="77.34375" height="56.25" rx="16.40625" fill="#FBFAF7" />
+    <path d="M51.5625 100.78125V76.171875L69.140625 91.40625L86.71875 76.171875V100.78125" stroke="#1F3A5F" stroke-width="7.265625" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+    <text x="272" y="244" font-family="Segoe UI" font-size="86" font-weight="700" fill="#FFFFFF" text-anchor="start" opacity="1" letter-spacing="-2.5">Memorix</text>
+    <text x="276" y="300" font-family="Segoe UI" font-size="30" font-weight="400" fill="#D7E3F0" text-anchor="start" opacity="1" letter-spacing="0">Offline flashcards. Smarter recall.</text>
+    <text x="276" y="348" font-family="Segoe UI" font-size="20" font-weight="400" fill="#9DBBE0" text-anchor="start" opacity="1" letter-spacing="0">Spaced repetition · No account · No ads</text>
+    <g transform="translate(800 110) rotate(6)">
+      <rect x="0" y="0" width="170" height="118" rx="18" fill="#FFFFFF" />
+      <rect x="18" y="26" width="118" height="10" rx="5" fill="#C9D6E4" />
+      <rect x="18" y="48" width="82" height="10" rx="5" fill="#C9D6E4" />
+      <circle cx="130" cy="84" r="9" fill="#6FA0D8" />
+    </g>
+    <g transform="translate(750 204) rotate(-5)">
+      <rect x="0" y="0" width="170" height="118" rx="18" fill="#6FA0D8" />
+      <rect x="0" y="0" width="170" height="118" rx="18" fill="none" />
+    </g>
+  </svg>
